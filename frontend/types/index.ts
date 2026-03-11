@@ -6,6 +6,8 @@ export interface Cryptocurrency {
   current_price: number
   market_cap: number
   market_cap_rank: number
+  price_change_percentage_24h: number
+  total_volume: number
   last_updated: string
 }
 
@@ -32,5 +34,13 @@ export interface CryptocurrencyDetail {
     market_cap: {
       usd: number
     }
+    total_volume: {
+      usd: number
+    }
+    price_change_percentage_24h: number
+    price_change_percentage_7d: number
+    circulating_supply: number
+    total_supply: number | null
+    max_supply: number | null
   }
 } 

@@ -39,8 +39,7 @@ export default function DetailPage({ crypto, error }: DetailPageProps) {
 export const getServerSideProps: GetServerSideProps = async ({ params }) => {
   try {
     const res = await fetch(`http://localhost:8080/api/cryptocurrency/${params?.id}`)
-    console.log(res)
-    
+
     if (!res.ok) {
       throw new Error(`Failed to fetch cryptocurrency: ${res.statusText}`)
     }
